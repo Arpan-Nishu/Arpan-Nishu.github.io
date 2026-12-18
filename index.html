@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arpan Nishu | Computational Bioengineering &amp; Open-Science Portfolio</title>
+  <meta name="description" content="Arpan Nishu, PhD Scholar at the Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati. Reproducible pipelines for Rheumatoid Arthritis, graph neural networks, wearable biosignals, and multi-target molecular dynamics.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-name">Arpan Nishu</span>
+        <span class="brand-sub">Indian Institute of Technology Guwahati</span>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#pipelines">Pipelines</a>
+        <a href="#benchmarks">Benchmarks</a>
+        <a href="#manuscripts">Manuscripts</a>
+        <a href="#governance">Reproducibility</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Doctoral Researcher &middot; Department of Biosciences and Bioengineering</p>
+        <h1>Reproducible Computational Systems for Rheumatoid Arthritis Detection, Validation, and Phytochemical Screening</h1>
+        <p class="lead">
+          My research connects wearable physiological sensing, air-gapped clinical data pipelines, graph neural networks,
+          multi-objective optimization, and seven-hub explicit-water molecular dynamics into end-to-end workflows that
+          recompute directly from raw public inputs with SHA-256 provenance verification.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#pipelines">Explore Open-Source Pipelines</a>
+          <a class="btn btn-secondary" href="mailto:n.arpan@iitg.ac.in">n.arpan@iitg.ac.in</a>
+        </div>
+        <div class="metrics-strip" aria-label="Verified portfolio metrics">
+          <div class="metric-card">
+            <span class="metric-value">1,146</span>
+            <span class="metric-label">Public human samples across 5 NCBI Gene Expression Omnibus cohorts</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">12,502</span>
+            <span class="metric-label">Annotated heartbeats validated on PhysioNet MIT-BIH records</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">0.9413</span>
+            <span class="metric-label">Coefficient of determination (R&sup2;) on 579 unseen Murcko scaffolds</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">21</span>
+            <span class="metric-label">Clean-room LaTeX manuscripts compiled with zero errors</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pipelines" class="section">
+      <div class="container">
+        <h2>Open-Source Reproducible Pipelines</h2>
+        <p class="section-intro">
+          Every computational result is structured to run locally or in Google Colaboratory (Colab) directly from raw inputs.
+          Public repository Uniform Resource Locators (URLs) and Zenodo Digital Object Identifiers (DOIs) are ready to activate on the first tagged release (<code>v1.0.0</code>).
+        </p>
+
+        <div class="card-grid">
+          <article class="card">
+            <span class="badge badge-navy">Core Framework</span>
+            <h3>OmniRA Framework</h3>
+            <p>
+              End-to-end Python repository combining raw public cohort downloaders, PyTorch graph neural networks,
+              hybrid Quantum-Behaved Particle Swarm / Grey Wolf Optimization (QPSO-GWO), an 8-agent directed acyclic graph,
+              watertight wrist-orthosis computer-aided design (CAD) geometry, and ESP32-C3 bench firmware.
+            </p>
+            <p class="card-meta">CLI: <code>python3 recompute_all_from_raw.py --ci-mode</code> | <code>--full</code></p>
+            <p class="card-status">Status: Clean local Git repository ready for public push &amp; GitHub Actions continuous integration (CI).</p>
+          </article>
+
+          <article class="card">
+            <span class="badge badge-emerald">Colab Notebook 01</span>
+            <h3>Human Transcriptomics &amp; Cardiac Validation</h3>
+            <p>
+              Fetches five de-identified human Rheumatoid Arthritis cohorts from the National Center for Biotechnology
+              Information Gene Expression Omnibus (NCBI GEO: <code>GSE93272</code>, <code>GSE55235</code>, <code>GSE55457</code>,
+              <code>GSE77298</code>, <code>GSE45291</code>), checks SHA-256 digests, runs inductive <code>Patient-GAT</code>
+              with Split-Conformal calibration, and validates six PhysioNet MIT-BIH Arrhythmia Database records.
+            </p>
+            <p class="card-meta">File: <code>notebooks/01_Real_Human_GEO_and_MITBIH_PatientGAT_Colab.ipynb</code></p>
+            <p class="card-status">Evidence Class: <code>[A]</code> Public human archives.</p>
+          </article>
+
+          <article class="card">
+            <span class="badge badge-emerald">Colab Notebook 02</span>
+            <h3>Molecular GraphPINN-GATv2 &amp; Swarm Optimizer</h3>
+            <p>
+              Trains physics-informed graph attention networks on 1,247 phytochemical metabolites using Bemis-Murcko
+              scaffold-disjoint splits (zero shared scaffolds between training and test sets), applies 8-bit integer (INT8)
+              quantization, and executes QPSO-GWO Pareto optimization plus causal firewall checks.
+            </p>
+            <p class="card-meta">File: <code>notebooks/02_Molecular_GraphPINN_GATv2_and_QPSO_GWO_Swarm_Colab.ipynb</code></p>
+            <p class="card-status">Evidence Class: <code>[C]</code> Deterministic computation &amp; <code>[S]</code> fixed-seed simulation.</p>
+          </article>
+
+          <article class="card">
+            <span class="badge badge-gold">Colab Notebook 03 &middot; GPU</span>
+            <h3>Seven-Hub Explicit-Water MD &amp; MM-PBSA</h3>
+            <p>
+              Automated OpenMM (AMBER <code>ff14SB</code> + OpenFF <code>2.1.0</code> + explicit TIP3P water) and GROMACS
+              plus <code>gmx_MMPBSA</code> workflow across seven Rheumatoid Arthritis protein targets: Tumor Necrosis Factor
+              alpha (<code>2AZ5</code>), Interleukin-6 (<code>1ALU</code>), Janus Kinase 1 (<code>3EYG</code>), STAT3 (<code>6NJS</code>),
+              NF-kappaB (<code>1SVC</code>), Cyclooxygenase-2 (<code>5KIR</code>), and 5-Lipoxygenase (<code>3V99</code>).
+            </p>
+            <p class="card-meta">File: <code>notebooks/03_7Hub_100ns_OpenMM_GROMACS_MMPBSA_Colab_GPU.ipynb</code></p>
+            <p class="card-status">Evidence Class: Setup <code>[C]</code>; full 100 ns production trajectories pending graphics processing unit (GPU) run <code>[B]</code>.</p>
+          </article>
+
+          <article class="card">
+            <span class="badge badge-navy">Authoring Suite</span>
+            <h3>TeXPad Academic Authoring Engine</h3>
+            <p>
+              Local LaTeX, Word document (DOCX), and presentation auditing workspace built for strict formatting,
+              citation checking, automated overflow checks, and clean-room compilation across doctoral reports,
+              posters, and journal submission archives.
+            </p>
+            <p class="card-meta">Portfolio verification: 43 / 43 projects passing (2,179 total pages).</p>
+            <p class="card-status">Status: Clean local Git repository (186 files) ready for public release.</p>
+          </article>
+
+          <article class="card">
+            <span class="badge badge-crimson">Hardware &amp; Silicon</span>
+            <h3>Wearable Bench Rig &amp; 130 nm ASIC Layout</h3>
+            <p>
+              Parametric wrist-orthosis stereolithography (STL) mesh (10,976 triangles, zero non-manifold edges, 84.93 g polylactic acid),
+              ESP32-C3 sensor-fusion firmware, serial audit logger, and a 130-nanometer Application-Specific Integrated Circuit (ASIC)
+              Graphic Database System II (GDSII) layout archive.
+            </p>
+            <p class="card-meta">Files: <code>hardware_bench/</code> &amp; <code>ra_soc_v3_micro_130nm.gds</code> (154,540 bytes).</p>
+            <p class="card-status">Evidence Class: CAD/layout <code>[C]</code>; physical bench wear-testing pending <code>[B]</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="benchmarks" class="section section-alt">
+      <div class="container">
+        <h2>Verified Benchmarks &amp; Epistemic Ledger</h2>
+        <p class="section-intro">
+          Every reported number carries an explicit evidence tag separating real public human archives (<code>[A]</code>),
+          deterministic computation and computer-aided design (<code>[C]</code>), fixed-seed simulation (<code>[S]</code>),
+          and pending physical bench, wet-lab, or 100-nanosecond high-performance computing execution (<code>[B]</code>).
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Benchmark / System</th>
+                <th>Verified Result</th>
+                <th>Validation Scope</th>
+                <th>Class</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>NCBI GEO Transcriptomics (5 Cohorts)</td>
+                <td>Patient-GAT AUROC 0.9375&ndash;1.0000; Split-Conformal coverage ~90.9%&ndash;91.1%</td>
+                <td><code>n = 1,146</code> human samples (<code>GSE45291</code> batch caveat noted)</td>
+                <td><span class="tag tag-a">[A] Public</span></td>
+              </tr>
+              <tr>
+                <td>PhysioNet MIT-BIH Arrhythmia Database</td>
+                <td>+0.356 beats/min bias, 0.700 beats/min MAE, 0.9973 LORO AUROC</td>
+                <td>6 records (<code>100, 101, 106, 108, 119, 200</code>), 12,502 beats</td>
+                <td><span class="tag tag-a">[A] Public</span></td>
+              </tr>
+              <tr>
+                <td>Molecular GraphPINN-GATv2 (FP32 / INT8)</td>
+                <td>FP32 R&sup2; = 0.9411 (RMSE 0.2240); INT8 R&sup2; = 0.9413 (RMSE 0.2236, 3.721&times; compression)</td>
+                <td>1,247 metabolites; 579 unseen Murcko-scaffold test molecules</td>
+                <td><span class="tag tag-c">[C] Compute</span></td>
+              </tr>
+              <tr>
+                <td>Hybrid QPSO-GWO Swarm Optimization</td>
+                <td>146 Pareto solutions; 3.95 mW, 318.47 h battery, 0.085% LoRaWAN, 0.8837 sensitivity</td>
+                <td>Zero constraint violations; 8 botanical leads across 7 scaffolds</td>
+                <td><span class="tag tag-s">[S] Sim (seed 2026)</span></td>
+              </tr>
+              <tr>
+                <td>8-Agent Inference-Time DAG Firewall</td>
+                <td>4 / 4 injected fault prunings; 0 causal leakage violations (<code>P2 &rarr; P1</code>)</td>
+                <td>Directed acyclic graph verification with SHA-256 ledger</td>
+                <td><span class="tag tag-s">[S] Sim (seed 2026)</span></td>
+              </tr>
+              <tr>
+                <td>130 nm Biomedical ASIC &amp; Orthosis STL</td>
+                <td>GDSII magic verified (154,540 bytes); STL watertight (10,976 triangles, 0 bad edges)</td>
+                <td>Fabrication-ready digital/mixed-signal &amp; 3D-print geometry</td>
+                <td><span class="tag tag-c">[C] CAD</span></td>
+              </tr>
+              <tr>
+                <td>7-Hub 100 ns MD, Wet Lab &amp; Clinical Trials</td>
+                <td>OpenMM, GROMACS/<code>gmx_MMPBSA</code>, and bench protocols audited &amp; ready</td>
+                <td>Full 100 ns GPU runs, bench tests, and human studies pending</td>
+                <td><span class="tag tag-b">[B] Pending</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="manuscripts" class="section">
+      <div class="container">
+        <h2>Manuscripts, Conference Posters &amp; Doctoral Milestones</h2>
+        <div class="three-col">
+          <div class="info-box">
+            <h3>21 Journal-Ready Manuscripts</h3>
+            <p>
+              Three flagship Science Citation Index (SCI) submission archives (<code>P16</code>, <code>P18</code>, <code>P15</code>)
+              plus 18 additional original research papers and systematic reviews. Every archive passed isolated clean-room
+              <code>pdflatex</code> and <code>bibtex</code> compilation with zero errors and exact page-count parity.
+            </p>
+          </div>
+          <div class="info-box">
+            <h3>4 International A0 Posters</h3>
+            <p>
+              Print-ready International Organization for Standardization (ISO) A0 portrait conference posters covering
+              wearable sensing, offline clinical software, phytochemical screening, and multi-scale Rheumatoid Arthritis modeling,
+              paired with submission-ready conference abstracts.
+            </p>
+          </div>
+          <div class="info-box">
+            <h3>4 Doctoral Milestone Packages</h3>
+            <p>
+              Complete report and presentation packages prepared for the Indian Institute of Technology Guwahati doctoral
+              track: State of the Art Seminar (SoAS), Annual Progress Report (APR), PhD Synopsis, and PhD Thesis defense.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="governance" class="section section-alt">
+      <div class="container">
+        <h2>Reproducibility, Air-Gapped Safety &amp; Data Governance</h2>
+        <div class="two-col">
+          <div>
+            <h3>Cryptographic Verification</h3>
+            <p>
+              Every release artifact, raw downloaded dataset, and generated result ledger is hashed with Secure Hash Algorithm
+              256-bit (SHA-256). An offline Docker environment (<code>network_mode: none</code>) and master test suite verify
+              archive integrity, model reload bounds, geometry watertightness, and color-accessibility compliance.
+            </p>
+          </div>
+          <div>
+            <h3>Strict Non-Fabrication &amp; Segregation</h3>
+            <p>
+              Public human archives (<code>[A]</code>), deterministic computations (<code>[C]</code>), and fixed-seed simulations
+              (<code>[S]</code>) are never conflated with unexecuted wet-lab assays, physical bench trials, or prospective clinical
+              studies (<code>[B]</code>). Causal domain blocks separate biological targets from health-system covariates to prevent
+              data leakage during cross-validation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>Arpan Nishu</strong> &middot; PhD Scholar, Department of Biosciences and Bioengineering,
+        Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India
+      </p>
+      <p>
+        Contact: <a href="mailto:n.arpan@iitg.ac.in">n.arpan@iitg.ac.in</a> &middot;
+        Licensed under Massachusetts Institute of Technology (MIT) License for open scientific reuse.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
